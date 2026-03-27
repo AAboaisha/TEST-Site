@@ -147,6 +147,23 @@
             box-shadow: 0 12px 24px rgba(6, 182, 212, 0.4);
         }
 
+        .lang-toggle {
+            background: transparent;
+            color: var(--accent);
+            padding: 0.5rem 1rem;
+            border: 1.5px solid var(--accent);
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .lang-toggle:hover {
+            background: var(--accent);
+            color: var(--primary);
+        }
+
         /* Hero Section */
         .hero {
             min-height: 100vh;
@@ -541,21 +558,24 @@
     <nav>
         <a href="#" class="logo">✨ Services</a>
         <ul class="nav-links">
-            <li><a href="#services">الخدمات</a></li>
-            <li><a href="#pricing">الأسعار</a></li>
-            <li><a href="#contact">التواصل</a></li>
+            <li><a href="#services" data-en="Services" data-ar="الخدمات">الخدمات</a></li>
+            <li><a href="#pricing" data-en="Pricing" data-ar="الأسعار">الأسعار</a></li>
+            <li><a href="#contact" data-en="Contact" data-ar="التواصل">التواصل</a></li>
         </ul>
-        <button class="cta-button">ابدأ الآن</button>
+        <div style="display: flex; gap: 1rem; align-items: center;">
+            <button class="lang-toggle" id="langToggle">English</button>
+            <button class="cta-button" data-en="Get Started" data-ar="ابدأ الآن">ابدأ الآن</button>
+        </div>
     </nav>
 
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
-            <h1>حلول <span class="highlight">خدمات</span> احترافية لنموك</h1>
-            <p>نقدم مجموعة شاملة من الخدمات المتخصصة المصممة لمساعدتك في تحقيق أهدافك وتطوير عملك إلى المستوى التالي.</p>
+            <h1><span data-en="Professional" data-ar="حلول">حلول</span> <span class="highlight" data-en="Service Solutions" data-ar="خدمات">خدمات</span> <span data-en="for Your Growth" data-ar="احترافية لنموك">احترافية لنموك</span></h1>
+            <p data-en="We provide a comprehensive range of specialized services designed to help you achieve your goals and take your business to the next level." data-ar="نقدم مجموعة شاملة من الخدمات المتخصصة المصممة لمساعدتك في تحقيق أهدافك وتطوير عملك إلى المستوى التالي.">نقدم مجموعة شاملة من الخدمات المتخصصة المصممة لمساعدتك في تحقيق أهدافك وتطوير عملك إلى المستوى التالي.</p>
             <div class="hero-cta">
-                <button class="btn-primary">استعرض الخدمات</button>
-                <button class="btn-secondary">تواصل معنا</button>
+                <button class="btn-primary" data-en="Explore Services" data-ar="استعرض الخدمات">استعرض الخدمات</button>
+                <button class="btn-secondary" data-en="Contact Us" data-ar="تواصل معنا">تواصل معنا</button>
             </div>
         </div>
         <div class="hero-visual">
@@ -578,45 +598,45 @@
     <!-- Services Section -->
     <section class="services" id="services">
         <div class="section-header">
-            <h2>خدماتنا</h2>
-            <p>اكتشف مجموعة متنوعة من الخدمات المتخصصة التي نقدمها لعملائنا الكرام</p>
+            <h2 data-en="Our Services" data-ar="خدماتنا">خدماتنا</h2>
+            <p data-en="Discover our diverse range of specialized services for your needs" data-ar="اكتشف مجموعة متنوعة من الخدمات المتخصصة التي نقدمها لعملائنا الكرام">اكتشف مجموعة متنوعة من الخدمات المتخصصة التي نقدمها لعملائنا الكرام</p>
         </div>
         <div class="services-grid">
             <div class="service-card">
                 <div class="service-icon">💡</div>
-                <h3>استشارات تقنية</h3>
-                <p>حصول على أفضل الاستشارات التقنية من خبرائنا المتخصصين في مجالات متعددة.</p>
-                <a href="#" class="service-link">تعرف أكثر →</a>
+                <h3 data-en="Technical Consulting" data-ar="استشارات تقنية">استشارات تقنية</h3>
+                <p data-en="Get the best technical advice from our specialized experts in various fields." data-ar="حصول على أفضل الاستشارات التقنية من خبرائنا المتخصصين في مجالات متعددة.">حصول على أفضل الاستشارات التقنية من خبرائنا المتخصصين في مجالات متعددة.</p>
+                <a href="#" class="service-link" data-en="Learn More →" data-ar="تعرف أكثر →">تعرف أكثر →</a>
             </div>
             <div class="service-card">
                 <div class="service-icon">🎨</div>
-                <h3>تصميم وتطوير</h3>
-                <p>إنشاء تصاميم احترافية وتطوير حلول ويب حديثة تناسب احتياجاتك.</p>
-                <a href="#" class="service-link">تعرف أكثر →</a>
+                <h3 data-en="Design & Development" data-ar="تصميم وتطوير">تصميم وتطوير</h3>
+                <p data-en="Create professional designs and develop modern web solutions tailored to your needs." data-ar="إنشاء تصاميم احترافية وتطوير حلول ويب حديثة تناسب احتياجاتك.">إنشاء تصاميم احترافية وتطوير حلول ويب حديثة تناسب احتياجاتك.</p>
+                <a href="#" class="service-link" data-en="Learn More →" data-ar="تعرف أكثر →">تعرف أكثر →</a>
             </div>
             <div class="service-card">
                 <div class="service-icon">📊</div>
-                <h3>تحليل البيانات</h3>
-                <p>استخراج رؤى قيمة من بيانات عملك لاتخاذ قرارات استراتيجية أفضل.</p>
-                <a href="#" class="service-link">تعرف أكثر →</a>
+                <h3 data-en="Data Analytics" data-ar="تحليل البيانات">تحليل البيانات</h3>
+                <p data-en="Extract valuable insights from your data to make better strategic decisions." data-ar="استخراج رؤى قيمة من بيانات عملك لاتخاذ قرارات استراتيجية أفضل.">استخراج رؤى قيمة من بيانات عملك لاتخاذ قرارات استراتيجية أفضل.</p>
+                <a href="#" class="service-link" data-en="Learn More →" data-ar="تعرف أكثر →">تعرف أكثر →</a>
             </div>
             <div class="service-card">
                 <div class="service-icon">🚀</div>
-                <h3>التسويق الرقمي</h3>
-                <p>استراتيجيات تسويقية متقدمة لزيادة الوعي بعلامتك التجارية.</p>
-                <a href="#" class="service-link">تعرف أكثر →</a>
+                <h3 data-en="Digital Marketing" data-ar="التسويق الرقمي">التسويق الرقمي</h3>
+                <p data-en="Advanced marketing strategies to increase awareness of your brand." data-ar="استراتيجيات تسويقية متقدمة لزيادة الوعي بعلامتك التجارية.">استراتيجيات تسويقية متقدمة لزيادة الوعي بعلامتك التجارية.</p>
+                <a href="#" class="service-link" data-en="Learn More →" data-ar="تعرف أكثر →">تعرف أكثر →</a>
             </div>
             <div class="service-card">
                 <div class="service-icon">🔒</div>
-                <h3>الأمان السيبراني</h3>
-                <p>حماية شاملة لبيانات وأنظمة عملك من التهديدات الإلكترونية.</p>
-                <a href="#" class="service-link">تعرف أكثر →</a>
+                <h3 data-en="Cybersecurity" data-ar="الأمان السيبراني">الأمان السيبراني</h3>
+                <p data-en="Comprehensive protection for your business data and systems from cyber threats." data-ar="حماية شاملة لبيانات وأنظمة عملك من التهديدات الإلكترونية.">حماية شاملة لبيانات وأنظمة عملك من التهديدات الإلكترونية.</p>
+                <a href="#" class="service-link" data-en="Learn More →" data-ar="تعرف أكثر →">تعرف أكثر →</a>
             </div>
             <div class="service-card">
                 <div class="service-icon">👥</div>
-                <h3>دعم العملاء</h3>
-                <p>فريق دعم متخصص متاح 24/7 لحل أي مشاكل أو استفسارات.</p>
-                <a href="#" class="service-link">تعرف أكثر →</a>
+                <h3 data-en="Customer Support" data-ar="دعم العملاء">دعم العملاء</h3>
+                <p data-en="Specialized support team available 24/7 to solve any issues or questions." data-ar="فريق دعم متخصص متاح 24/7 لحل أي مشاكل أو استفسارات.">فريق دعم متخصص متاح 24/7 لحل أي مشاكل أو استفسارات.</p>
+                <a href="#" class="service-link" data-en="Learn More →" data-ar="تعرف أكثر →">تعرف أكثر →</a>
             </div>
         </div>
     </section>
@@ -624,75 +644,75 @@
     <!-- Pricing Section -->
     <section class="pricing" id="pricing">
         <div class="section-header">
-            <h2>باقاتنا</h2>
-            <p>اختر الباقة التي تناسب احتياجات عملك</p>
+            <h2 data-en="Our Plans" data-ar="باقاتنا">باقاتنا</h2>
+            <p data-en="Choose the plan that suits your business needs" data-ar="اختر الباقة التي تناسب احتياجات عملك">اختر الباقة التي تناسب احتياجات عملك</p>
         </div>
         <div class="pricing-grid">
             <div class="pricing-card">
-                <h3>بداية</h3>
-                <div class="price-tag">99<span style="font-size: 1rem;">ر.س</span></div>
-                <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">شهري</p>
+                <h3 data-en="Starter" data-ar="بداية">بداية</h3>
+                <div class="price-tag">99<span style="font-size: 1rem;" data-en="/month" data-ar="ر.س">/ر.س</span></div>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem;" data-en="Monthly" data-ar="شهري">شهري</p>
                 <ul class="pricing-features">
-                    <li>5 مشاريع</li>
-                    <li>دعم بريدي</li>
-                    <li>تقارير أساسية</li>
-                    <li>وصول محدود للأدوات</li>
+                    <li data-en="5 Projects" data-ar="5 مشاريع">5 مشاريع</li>
+                    <li data-en="Email Support" data-ar="دعم بريدي">دعم بريدي</li>
+                    <li data-en="Basic Reports" data-ar="تقارير أساسية">تقارير أساسية</li>
+                    <li data-en="Limited Tools Access" data-ar="وصول محدود للأدوات">وصول محدود للأدوات</li>
                 </ul>
-                <button class="btn-secondary" style="width: 100%;">اختر الآن</button>
+                <button class="btn-secondary" style="width: 100%;" data-en="Choose Now" data-ar="اختر الآن">اختر الآن</button>
             </div>
             <div class="pricing-card">
-                <h3>احترافي</h3>
-                <div class="price-tag">299<span style="font-size: 1rem;">ر.س</span></div>
-                <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">شهري</p>
+                <h3 data-en="Professional" data-ar="احترافي">احترافي</h3>
+                <div class="price-tag">299<span style="font-size: 1rem;" data-en="/month" data-ar="ر.س">/ر.س</span></div>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem;" data-en="Monthly" data-ar="شهري">شهري</p>
                 <ul class="pricing-features">
-                    <li>مشاريع غير محدودة</li>
-                    <li>دعم الأولوية</li>
-                    <li>تقارير متقدمة</li>
-                    <li>وصول كامل للأدوات</li>
-                    <li>تحليلات مخصصة</li>
+                    <li data-en="Unlimited Projects" data-ar="مشاريع غير محدودة">مشاريع غير محدودة</li>
+                    <li data-en="Priority Support" data-ar="دعم الأولوية">دعم الأولوية</li>
+                    <li data-en="Advanced Reports" data-ar="تقارير متقدمة">تقارير متقدمة</li>
+                    <li data-en="Full Tools Access" data-ar="وصول كامل للأدوات">وصول كامل للأدوات</li>
+                    <li data-en="Custom Analytics" data-ar="تحليلات مخصصة">تحليلات مخصصة</li>
                 </ul>
-                <button class="btn-primary" style="width: 100%;">اختر الآن</button>
+                <button class="btn-primary" style="width: 100%;" data-en="Choose Now" data-ar="اختر الآن">اختر الآن</button>
             </div>
             <div class="pricing-card">
-                <h3>إنترابرايز</h3>
-                <div class="price-tag">تخصيص</div>
-                <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">حسب الاحتياج</p>
+                <h3 data-en="Enterprise" data-ar="إنترابرايز">إنترابرايز</h3>
+                <div class="price-tag" data-en="Custom" data-ar="تخصيص">تخصيص</div>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem;" data-en="As Needed" data-ar="حسب الاحتياج">حسب الاحتياج</p>
                 <ul class="pricing-features">
-                    <li>حل كامل مخصص</li>
-                    <li>دعم مخصص 24/7</li>
-                    <li>تكامل كامل</li>
-                    <li>ضمانات SLA</li>
-                    <li>فريق مخصص</li>
+                    <li data-en="Custom Solution" data-ar="حل كامل مخصص">حل كامل مخصص</li>
+                    <li data-en="24/7 Dedicated Support" data-ar="دعم مخصص 24/7">دعم مخصص 24/7</li>
+                    <li data-en="Full Integration" data-ar="تكامل كامل">تكامل كامل</li>
+                    <li data-en="SLA Guarantees" data-ar="ضمانات SLA">ضمانات SLA</li>
+                    <li data-en="Dedicated Team" data-ar="فريق مخصص">فريق مخصص</li>
                 </ul>
-                <button class="btn-secondary" style="width: 100%;">تواصل معنا</button>
+                <button class="btn-secondary" style="width: 100%;" data-en="Contact Us" data-ar="تواصل معنا">تواصل معنا</button>
             </div>
         </div>
     </section>
 
     <!-- Contact Section -->
     <section id="contact" style="padding: 100px 5%; background: rgba(30, 41, 59, 0.5); border-top: 1px solid rgba(6, 182, 212, 0.1); text-align: center;">
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 2rem; font-weight: 700;">هل أنت مستعد؟</h2>
-        <p style="font-size: 1.1rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto 2rem;">ابدأ مع خدماتنا الآن واحصل على استشارة مجانية من فريقنا</p>
-        <button class="btn-primary">احصل على استشارة مجانية</button>
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 2rem; font-weight: 700;" data-en="Ready to Get Started?" data-ar="هل أنت مستعد؟">هل أنت مستعد؟</h2>
+        <p style="font-size: 1.1rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto 2rem;" data-en="Start with our services now and get a free consultation from our team" data-ar="ابدأ مع خدماتنا الآن واحصل على استشارة مجانية من فريقنا">ابدأ مع خدماتنا الآن واحصل على استشارة مجانية من فريقنا</p>
+        <button class="btn-primary" data-en="Get Free Consultation" data-ar="احصل على استشارة مجانية">احصل على استشارة مجانية</button>
     </section>
 
     <!-- Footer -->
     <footer>
         <div class="footer-content">
             <div class="footer-section">
-                <h4>الشركة</h4>
-                <a href="#">من نحن</a><br>
-                <a href="#">المميزات</a><br>
-                <a href="#">الأسعار</a>
+                <h4 data-en="Company" data-ar="الشركة">الشركة</h4>
+                <a href="#" data-en="About Us" data-ar="من نحن">من نحن</a><br>
+                <a href="#" data-en="Features" data-ar="المميزات">المميزات</a><br>
+                <a href="#" data-en="Pricing" data-ar="الأسعار">الأسعار</a>
             </div>
             <div class="footer-section">
-                <h4>الموارد</h4>
-                <a href="#">المدونة</a><br>
-                <a href="#">التوثيق</a><br>
-                <a href="#">الدعم</a>
+                <h4 data-en="Resources" data-ar="الموارد">الموارد</h4>
+                <a href="#" data-en="Blog" data-ar="المدونة">المدونة</a><br>
+                <a href="#" data-en="Documentation" data-ar="التوثيق">التوثيق</a><br>
+                <a href="#" data-en="Support" data-ar="الدعم">الدعم</a>
             </div>
             <div class="footer-section">
-                <h4>تابعنا</h4>
+                <h4 data-en="Follow Us" data-ar="تابعنا">تابعنا</h4>
                 <div class="social-links">
                     <a href="#" class="social-link">f</a>
                     <a href="#" class="social-link">𝕏</a>
@@ -701,11 +721,70 @@
             </div>
         </div>
         <div style="border-top: 1px solid rgba(6, 182, 212, 0.1); padding-top: 2rem;">
-            <p>&copy; 2024 خدماتنا. جميع الحقوق محفوظة.</p>
+            <p data-en="© 2024 Our Services. All rights reserved." data-ar="© 2024 خدماتنا. جميع الحقوق محفوظة.">© 2024 خدماتنا. جميع الحقوق محفوظة.</p>
         </div>
     </footer>
 
     <script>
+        let currentLanguage = 'ar'; // اللغة الافتراضية
+
+        // دالة تبديل اللغة
+        function toggleLanguage() {
+            currentLanguage = currentLanguage === 'ar' ? 'en' : 'ar';
+            updatePageLanguage();
+            localStorage.setItem('preferredLanguage', currentLanguage);
+        }
+
+        // دالة تحديث اللغة في الصفحة
+        function updatePageLanguage() {
+            const html = document.documentElement;
+            const langButton = document.getElementById('langToggle');
+            
+            // تحديث اتجاه الصفحة
+            html.dir = currentLanguage === 'ar' ? 'rtl' : 'ltr';
+            html.lang = currentLanguage;
+            
+            // تحديث نص الزر
+            langButton.textContent = currentLanguage === 'ar' ? 'English' : 'العربية';
+            
+            // تحديث جميع العناصر التي تحتوي على ترجمة
+            document.querySelectorAll('[data-en][data-ar]').forEach(element => {
+                const newText = currentLanguage === 'ar' ? element.dataset.ar : element.dataset.en;
+                
+                // التحقق من نوع العنصر
+                if (element.tagName === 'BUTTON' || element.tagName === 'A') {
+                    element.textContent = newText;
+                } else {
+                    element.textContent = newText;
+                }
+            });
+            
+            // تحديث الأسعار والنصوص الخاصة
+            updatePricingText();
+        }
+
+        // دالة تحديث نصوص الأسعار والشهري
+        function updatePricingText() {
+            const priceSpans = document.querySelectorAll('.price-tag span');
+            priceSpans.forEach(span => {
+                if (span.dataset.en) {
+                    span.textContent = currentLanguage === 'ar' ? span.dataset.ar : span.dataset.en;
+                }
+            });
+        }
+
+        // إضافة مستمع الحدث للزر
+        document.getElementById('langToggle').addEventListener('click', toggleLanguage);
+
+        // تحميل اللغة المفضلة من التخزين
+        window.addEventListener('DOMContentLoaded', () => {
+            const savedLanguage = localStorage.getItem('preferredLanguage');
+            if (savedLanguage) {
+                currentLanguage = savedLanguage;
+                updatePageLanguage();
+            }
+        });
+
         // Smooth scroll for navigation
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
